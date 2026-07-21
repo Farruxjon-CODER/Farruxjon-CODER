@@ -1,56 +1,24 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=280&color=gradient&text=Farruxjon%20Yusupjanov&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20|%20Telegram%20Bot%20Developer&descAlignY=58"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=260&color=gradient&text=Farruxjon%20Yusupjanov&fontAlign=50&fontAlignY=40&fontSize=55&desc=Full%20Stack%20Developer&descAlignY=60&animation=fadeIn"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&size=24&duration=3500&pause=1200&color=58A6FF&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B+Welcome+to+my+GitHub;Full+Stack+Developer;Node.js+%7C+Express+%7C+Vue.js;Building+Telegram+Bots;Always+Learning+New+Things"/>
+# 👋 Hi, I'm Farruxjon
+
+### 🚀 Full Stack Developer from Uzbekistan 🇺🇿
+
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=25&duration=3000&pause=1000&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;Node.js+%7C+Express+%7C+Vue.js;Building+Telegram+Bots;Always+Learning+New+Technologies"/>
 
 </div>
 
 ---
 
-# 👨‍💻 About Me
+# 💫 About Me
 
-```javascript
-const farruxjon = {
-    location: "Uzbekistan 🇺🇿",
-    role: "Full Stack Developer",
-
-    frontend: [
-        "HTML",
-        "CSS",
-        "JavaScript",
-        "TypeScript",
-        "Vue.js",
-        "Tailwind CSS",
-        "Bootstrap"
-    ],
-
-    backend: [
-        "Node.js",
-        "Express.js",
-        "REST API"
-    ],
-
-    database: [
-        "MongoDB",
-        "PostgreSQL",
-        "Prisma"
-    ],
-
-    tools: [
-        "Git",
-        "GitHub",
-        "VS Code",
-        "Linux"
-    ],
-
-    currentlyLearning: [
-        "System Design",
-        "Docker",
-        "Backend Architecture"
-    ]
-}
-```
+- 💻 Full Stack Developer
+- 🚀 Building Telegram Bots & REST APIs
+- 🌱 Learning Modern Backend Technologies
+- ⚡ Love solving real-world problems
+- 🇺🇿 Based in Uzbekistan
 
 ---
 
@@ -58,35 +26,35 @@ const farruxjon = {
 
 <p align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,nodejs,express,vue,tailwind,bootstrap,mongodb,postgres,prisma,git,github,vscode,linux,docker&perline=9"/>
+<img src="https://skillicons.dev/icons?i=js,ts,nodejs,express,vue,mongodb,postgres,prisma,html,css,tailwind,bootstrap,git,github,vscode,linux,docker"/>
 
 </p>
 
 ---
 
-# 📊 GitHub Statistics
+# 📊 GitHub Stats
 
 <p align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Farruxjon-CODER&show_icons=true&theme=tokyonight&hide_border=true&border_radius=15"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Farruxjon-CODER&show_icons=true&theme=tokyonight&hide_border=true"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Farruxjon-CODER&layout=compact&theme=tokyonight&hide_border=true&border_radius=15"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Farruxjon-CODER&layout=compact&theme=tokyonight&hide_border=true"/>
 
 </p>
 
 ---
 
-# 🔥 Contribution Streak
+# 🔥 GitHub Streak
 
 <p align="center">
 
-<img src="https://streak-stats.demolab.com?user=Farruxjon-CODER&theme=tokyonight&hide_border=true&border_radius=15"/>
+<img src="https://streak-stats.demolab.com?user=Farruxjon-CODER&theme=tokyonight&hide_border=true"/>
 
 </p>
 
 ---
 
-# 📈 Activity Graph
+# 📈 Contribution Graph
 
 <p align="center">
 
@@ -100,11 +68,9 @@ const farruxjon = {
 
 <p align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=Farruxjon-CODER&theme=tokyonight&row=2&column=4&margin-w=15&margin-h=15"/>
+<img src="https://github-profile-trophy.vercel.app/?username=Farruxjon-CODER&theme=tokyonight&column=4&margin-w=15&margin-h=15"/>
 
 </p>
-
----
 
 # 📌 Featured Projects
 
@@ -118,7 +84,7 @@ const farruxjon = {
 
 ---
 
-# 🌐 Connect With Me
+# 📫 Connect
 
 <p align="center">
 
@@ -136,8 +102,8 @@ const farruxjon = {
 
 <div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=Farruxjon-CODER&style=for-the-badge&color=blue"/>
-
 ### ⭐ Thanks for visiting my profile!
+
+<img src="https://komarev.com/ghpvc/?username=Farruxjon-CODER&style=for-the-badge&color=blue"/>
 
 </div>
