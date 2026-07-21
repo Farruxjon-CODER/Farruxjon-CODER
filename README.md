@@ -1,60 +1,60 @@
-<p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4facfe,100:00f2fe&height=220&section=header&text=Farruxjon%20Yusupjanov%20Xamidovich&fontSize=42&fontColor=ffffff"/>
-</p>
+<div align="center">
 
-<h1 align="center">Hi 👋, I'm Farruxjon</h1>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=260&color=gradient&text=Farruxjon%20Yusupjanov&fontAlign=50&fontAlignY=40&fontSize=55&desc=Full%20Stack%20Developer&descAlignY=60&animation=fadeIn"/>
 
-<h3 align="center">🚀 Full Stack Developer from Uzbekistan 🇺🇿</h3>
+# 👋 Hi, I'm Farruxjon
 
-<p align="center">
-I enjoy building modern web applications, Telegram bots, REST APIs, and backend systems using JavaScript and TypeScript.
-</p>
+### 🚀 Full Stack Developer from Uzbekistan 🇺🇿
 
----
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=25&duration=3000&pause=1000&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;Node.js+%7C+Express+%7C+Vue.js;Building+Telegram+Bots;Always+Learning+New+Technologies"/>
 
-## 👨‍💻 About Me
-
-- 🌱 Currently learning **Full Stack Development**
-- 💼 Working with **Node.js, Express.js, Vue.js**
-- 🗄️ Databases: **MongoDB, PostgreSQL, Prisma**
-- 🤖 Building **Telegram Bots**
-- ⚡ Love solving real-world problems with code
+</div>
 
 ---
 
-## 🚀 Tech Stack
+# 💫 About Me
 
-<p align="left">
-
-<img src="https://skillicons.dev/icons?i=js,ts,nodejs,express,vue,mongodb,postgres,prisma,html,css,tailwind,bootstrap,git,github,vscode,linux" />
-
-</p>
+- 💻 Full Stack Developer
+- 🚀 Building Telegram Bots & REST APIs
+- 🌱 Learning Modern Backend Technologies
+- ⚡ Love solving real-world problems
+- 🇺🇿 Based in Uzbekistan
 
 ---
 
-## 📊 GitHub Stats
+# 🚀 Tech Stack
 
 <p align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Farruxjon-CODER&show_icons=true&theme=tokyonight"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Farruxjon-CODER&layout=compact&theme=tokyonight"/>
+<img src="https://skillicons.dev/icons?i=js,ts,nodejs,express,vue,mongodb,postgres,prisma,html,css,tailwind,bootstrap,git,github,vscode,linux,docker"/>
 
 </p>
 
 ---
 
-## 🔥 GitHub Streak
+# 📊 GitHub Stats
 
 <p align="center">
 
-<img src="https://streak-stats.demolab.com?user=Farruxjon-CODER&theme=tokyonight"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Farruxjon-CODER&show_icons=true&theme=tokyonight&hide_border=true"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Farruxjon-CODER&layout=compact&theme=tokyonight&hide_border=true"/>
 
 </p>
 
 ---
 
-## 📈 Contribution Graph
+# 🔥 GitHub Streak
+
+<p align="center">
+
+<img src="https://streak-stats.demolab.com?user=Farruxjon-CODER&theme=tokyonight&hide_border=true"/>
+
+</p>
+
+---
+
+# 📈 Contribution Graph
 
 <p align="center">
 
@@ -64,19 +64,36 @@ I enjoy building modern web applications, Telegram bots, REST APIs, and backend 
 
 ---
 
-## 🌍 Connect with me
+# 🏆 GitHub Trophies
 
-<p>
+<p align="center">
 
-📧 Email:
-<b>yusufjonfarrux77@gmail.com</b>
+<img src="https://github-profile-trophy.vercel.app/?username=Farruxjon-CODER&theme=tokyonight&column=4&margin-w=15&margin-h=15"/>
 
 </p>
 
 ---
 
+# 📫 Connect
+
 <p align="center">
 
-⭐ Thanks for visiting my profile!
+<a href="mailto:yusufjonfarrux77@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://github.com/Farruxjon-CODER">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
+</a>
 
 </p>
+
+---
+
+<div align="center">
+
+### ⭐ Thanks for visiting my profile!
+
+<img src="https://komarev.com/ghpvc/?username=Farruxjon-CODER&style=for-the-badge&color=blue"/>
+
+</div>
