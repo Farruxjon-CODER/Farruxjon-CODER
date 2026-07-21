@@ -1,5 +1,5 @@
 <p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4facfe,100:00f2fe&height=220&section=header&text=Farruxjon%20Yusupjanov&fontSize=42&fontColor=ffffff"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4facfe,100:00f2fe&height=220&section=header&text=Farruxjon%20Yusupjanov%20Xamidovich&fontSize=42&fontColor=ffffff"/>
 </p>
 
 <h1 align="center">Hi 👋, I'm Farruxjon</h1>
