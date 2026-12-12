@@ -24,12 +24,13 @@
 const farruxjon = {
   role: "Full Stack Developer",
   location: "Syrdarya, Uzbekistan",
-  focus: ["Telegram bots", "Payment systems", "Web apps", "REST APIs"],
+  focus: ["Telegram bots", "Payment systems", "Web apps", "Mobile apps", "REST APIs"],
   frontend: ["Vue 3", "React", "Next.js", "TypeScript", "Tailwind CSS"],
-  backend: ["Node.js", "Express", "C# / .NET", "Python / FastAPI", "Java / Spring Boot"],
+  mobile: ["React Native", "Expo"],
+  backend: ["Node.js", "NestJS", "Express", "C# / .NET", "Python / FastAPI", "Java / Spring Boot"],
   databases: ["PostgreSQL", "MongoDB", "Prisma", "Firebase"],
   experience: "1.5+ years",
-  currently: "Shipping AI agents on Cloudflare Workers + Gemini",
+  currently: "Building OFEDU English, a CEFR English app for Android (Expo + NestJS)",
   openToWork: true,
 };
 ```
@@ -40,7 +41,7 @@ const farruxjon = {
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=js,ts,vue,react,nextjs,tailwind,html,css,bootstrap,vite&perline=10" />
     <br/>
-    <img src="https://skillicons.dev/icons?i=nodejs,express,cs,dotnet,python,fastapi,java,spring,postgres,mongodb&perline=10" />
+    <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,cs,dotnet,python,fastapi,java,spring,postgres,mongodb&perline=11" />
     <br/>
     <img src="https://skillicons.dev/icons?i=prisma,firebase,cloudflare,docker,nginx,git,github,netlify,linux,figma&perline=10" />
   </a>
@@ -68,6 +69,26 @@ const farruxjon = {
       <img src="https://img.shields.io/badge/.NET_8-512BD4?style=flat-square&logo=dotnet&logoColor=white"/>
       <img src="https://img.shields.io/badge/WPF-0078D6?style=flat-square&logo=windows&logoColor=white"/>
       <img src="https://img.shields.io/badge/SignalR-512BD4?style=flat-square&logo=dotnet&logoColor=white"/>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><img src="https://api.iconify.design/tabler/language.svg?color=%2300f5ff" width="20" align="top"/> OFEDU English</h3>
+      CEFR English course app for Android (A1–B1): grammar, reading, listening, speaking and writing, a vocabulary trainer and 1v1 battles. Offline-first with SQLite and sync to a NestJS API, plus an admin panel.
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white"/>
+      <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
+      <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white"/>
+      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white"/>
+    </td>
+    <td width="50%" valign="top">
+      <h3><img src="https://api.iconify.design/tabler/chef-hat.svg?color=%23f24e1e" width="20" align="top"/> <a href="https://github.com/Farruxjon-CODER/mirandi-restaurant">Mirandi Restaurant</a></h3>
+      Site for a family restaurant and choyxona in Tashkent: 40-dish menu with photos and prices, banquet halls, delivery and table booking, in Uzbek, Russian and English.
+      <br/><br/>
+      <a href="https://mirandi-restaurant.netlify.app"><img src="https://img.shields.io/badge/Site-live-00f5ff?style=flat-square&logo=netlify&logoColor=white"/></a>
+      <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
     </td>
   </tr>
   <tr>
