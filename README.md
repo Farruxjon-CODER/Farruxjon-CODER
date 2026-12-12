@@ -26,8 +26,9 @@ const farruxjon = {
   location: "Syrdarya, Uzbekistan",
   focus: ["Telegram bots", "Payment systems", "Web apps", "REST APIs"],
   frontend: ["Vue 3", "React", "Next.js", "TypeScript", "Tailwind CSS"],
-  backend: ["Node.js", "Express", "Java / Spring Boot", "Python"],
+  backend: ["Node.js", "Express", "C# / .NET", "Python / FastAPI", "Java / Spring Boot"],
   databases: ["PostgreSQL", "MongoDB", "Prisma", "Firebase"],
+  experience: "1.5+ years",
   currently: "Shipping AI agents on Cloudflare Workers + Gemini",
   openToWork: true,
 };
@@ -39,15 +40,36 @@ const farruxjon = {
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=js,ts,vue,react,nextjs,tailwind,html,css,bootstrap,vite&perline=10" />
     <br/>
-    <img src="https://skillicons.dev/icons?i=nodejs,express,java,spring,python,postgres,mongodb,prisma,firebase,cloudflare&perline=10" />
+    <img src="https://skillicons.dev/icons?i=nodejs,express,cs,dotnet,python,fastapi,java,spring,postgres,mongodb&perline=10" />
     <br/>
-    <img src="https://skillicons.dev/icons?i=git,github,docker,netlify,vercel,linux,vscode,figma,postman,idea&perline=10" />
+    <img src="https://skillicons.dev/icons?i=prisma,firebase,cloudflare,docker,nginx,git,github,netlify,linux,figma&perline=10" />
   </a>
 </p>
 
 ## <img src="https://api.iconify.design/tabler/rocket.svg?color=%2300f5ff" width="26" align="top"/> Featured projects
 
 <table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><img src="https://api.iconify.design/tabler/school.svg?color=%2300f5ff" width="20" align="top"/> ExamPro</h3>
+      History learning Telegram Mini App with tests, paid PDF/Word guides, manual payment approval and an admin panel. Built end to end, <b>2000+ users</b>.
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Vue_3-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white"/>
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
+      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white"/>
+    </td>
+    <td width="50%" valign="top">
+      <h3><img src="https://api.iconify.design/tabler/shield-lock.svg?color=%23bf5fff" width="20" align="top"/> Safe Exam Browser</h3>
+      Windows kiosk app for online exams: system lockdown, forbidden-app watchdog, on-device camera proctoring and a SignalR admin panel over LAN. <b>100+ users</b>.
+      <br/><br/>
+      <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white"/>
+      <img src="https://img.shields.io/badge/.NET_8-512BD4?style=flat-square&logo=dotnet&logoColor=white"/>
+      <img src="https://img.shields.io/badge/WPF-0078D6?style=flat-square&logo=windows&logoColor=white"/>
+      <img src="https://img.shields.io/badge/SignalR-512BD4?style=flat-square&logo=dotnet&logoColor=white"/>
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <h3><img src="https://api.iconify.design/tabler/credit-card.svg?color=%2300f5ff" width="20" align="top"/> <a href="https://github.com/Farruxjon-CODER/payment_bot-AdminDashboard">EduPay</a></h3>
@@ -113,7 +135,7 @@ const farruxjon = {
 ## <img src="https://api.iconify.design/tabler/chart-bar.svg?color=%2300f5ff" width="26" align="top"/> GitHub stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Farruxjon-CODER&show_icons=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=00f5ff&icon_color=bf5fff&text_color=c9d1d9&hide_border=true&border_radius=12"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Farruxjon-CODER&show_icons=true&count_private=true&bg_color=0d1117&title_color=00f5ff&icon_color=bf5fff&text_color=c9d1d9&hide_border=true&border_radius=12"/>
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Farruxjon-CODER&layout=compact&langs_count=8&bg_color=0d1117&title_color=00f5ff&text_color=c9d1d9&hide_border=true&border_radius=12"/>
 </p>
 
