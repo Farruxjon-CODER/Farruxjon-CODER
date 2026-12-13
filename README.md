@@ -24,9 +24,10 @@
 const farruxjon = {
   role: "Full Stack Developer",
   location: "Syrdarya, Uzbekistan",
-  focus: ["Telegram bots", "Payment systems", "Web apps", "Mobile apps", "REST APIs"],
+  focus: ["Telegram bots", "Payment systems", "Web apps", "Mobile apps", "REST APIs", "Games"],
   frontend: ["Vue 3", "React", "Next.js", "TypeScript", "Tailwind CSS"],
   mobile: ["React Native", "Expo"],
+  gamedev: ["Unity 6", "C#"],
   backend: ["Node.js", "NestJS", "Express", "C# / .NET", "Python / FastAPI", "Java / Spring Boot"],
   databases: ["PostgreSQL", "MongoDB", "Prisma", "Firebase"],
   experience: "1.5+ years",
@@ -41,7 +42,7 @@ const farruxjon = {
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=js,ts,vue,react,nextjs,tailwind,html,css,bootstrap,vite&perline=10" />
     <br/>
-    <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,cs,dotnet,python,fastapi,java,spring,postgres,mongodb&perline=11" />
+    <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,cs,dotnet,unity,python,fastapi,java,spring,postgres,mongodb&perline=12" />
     <br/>
     <img src="https://skillicons.dev/icons?i=prisma,firebase,cloudflare,docker,nginx,git,github,netlify,linux,figma&perline=10" />
   </a>
@@ -50,6 +51,18 @@ const farruxjon = {
 ## <img src="https://api.iconify.design/tabler/rocket.svg?color=%2300f5ff" width="26" align="top"/> Featured projects
 
 <table>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3><img src="https://api.iconify.design/tabler/device-gamepad-2.svg?color=%23bf5fff" width="20" align="top"/> <a href="https://github.com/Farruxjon-CODER/nuri-platformer">Nuri: Sarguzasht</a> <sup>new</sup></h3>
+      <a href="https://github.com/Farruxjon-CODER/nuri-platformer"><img src="https://raw.githubusercontent.com/Farruxjon-CODER/nuri-platformer/main/docs/lava.webp" width="420" align="right" alt="Nuri: Sarguzasht gameplay"/></a>
+      Original 2D pixel-art platformer in Unity 6: 6 levels, 5 enemy types, lava, saw blades, falling icicles and timed platforms. Double jump, wall jump and dash, on-screen touch controls on Android. All art and sound are generated in code, and the build tests itself level by level.
+      <br/><br/>
+      <a href="https://github.com/Farruxjon-CODER/nuri-platformer/releases/latest"><img src="https://img.shields.io/badge/Download-APK_%C2%B7_Windows-00f5ff?style=flat-square&logo=android&logoColor=white"/></a>
+      <img src="https://img.shields.io/badge/Unity_6-000000?style=flat-square&logo=unity&logoColor=white"/>
+      <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white"/>
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <h3><img src="https://api.iconify.design/tabler/school.svg?color=%2300f5ff" width="20" align="top"/> ExamPro</h3>
